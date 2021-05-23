@@ -17,7 +17,7 @@ So, when using parsers multiple times you need to use `Named()` or `Separate()` 
 
 ```c#
 Parser first = ("hello" & Terminals.WhiteSpace).Named("first");
-Parser second = "second"
+Parser second = "second";
 
 Parser top = first & second | first;
 ```
